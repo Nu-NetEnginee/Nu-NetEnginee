@@ -1,33 +1,33 @@
-# Hi, I'm Muh. Yunus (`Nu-NetEnginee`) 👋
+# Halo, saya Muh. Yunus (`Nu-NetEnginee`) 👋
 
-**Linux System Administrator • Proxmox VE • Network Infrastructure • Bash Automation**  
-Operating from **Balikpapan, East Kalimantan, Indonesia** 🇮🇩
+**Pengelola Server Linux • Virtualisasi Proxmox VE • Infrastruktur Jaringan • Otomasi**  
+Berbasis di **Balikpapan, Kalimantan Timur, Indonesia** 🇮🇩
 
-I focus on building stable, secure, and well-documented Linux & virtualization infrastructure—turning day-to-day operational troubleshooting into reproducible runbooks and automation scripts.
-
----
-
-### 🔧 Core Stack & Focus Areas
-- **Virtualization & Clustering:** Proxmox VE (3-Node HA Cluster, Corosync, Quorum Management, LXC)
-- **Security & Firewall:** `pve-firewall` (IPSet-based policies), `nftables`, `ufw` coexistence hardening
-- **OS & Automation:** Debian / Linux Administration, `systemd` drop-in overrides, Bash scripting
-- **Networking:** VLAN segmentation, routing troubleshooting, VPN management access
+Saya fokus membangun dan menjaga sistem server agar **stabil, aman, dan mudah dikelola**. Di akun GitHub ini, saya mendokumentasikan pengalaman nyata di lapangan—mulai dari memperbaiki masalah server hingga merapikan alur kerja otomatis—ke dalam panduan langkah demi langkah yang rapi dan aman untuk dipelajari bersama.
 
 ---
 
-### 📌 Featured Repositories
+### 🔧 Bidang yang Saya Kerjakan
+- **Pengelolaan Server & Virtualisasi:** Menggabungkan beberapa server fisik menjadi satu kesatuan (*cluster* Proxmox VE) agar layanan tetap berjalan lancar meski salah satu server perlu diperbaiki.
+- **Keamanan & Firewall:** Mengatur siapa saja yang boleh mengakses server agar terlindung dari gangguan luar, sekaligus memastikan fitur keamanan antar-layanan tidak saling bentrok.
+- **Otomasi Kerja:** Membuat skrip sederhana (Bash) untuk mempercepat pekerjaan berulang seperti pengecekan kondisi server dan pemasangan pengaturan massal.
+- **Jaringan Komputer:** Menata jalur komunikasi antar-perangkat, akses jarak jauh yang aman (VPN), serta pemecahan masalah koneksi.
+
+---
+
+### 📌 Panduan & Proyek Pilihan
 - **[proxmox-ha-cluster-firewall-runbook](https://github.com/Nu-NetEnginee/proxmox-ha-cluster-firewall-runbook)**  
-  Sanitized runbook for deploying a 3-node Proxmox VE HA cluster with standardized `IPSet` firewall rules and `nftables`/`ufw` protection for LXC containers.
+  Panduan lengkap membangun *cluster* Proxmox VE dengan 3 server, lengkap dengan contoh aturan keamanan dan skrip bantu yang sudah dibersihkan dari data pribadi/produksi (bisa langsung disesuaikan dengan jaringan Anda sendiri).
 - **[linux-firewall-ufw-vs-nftables-guide](https://github.com/Nu-NetEnginee/linux-firewall-ufw-vs-nftables-guide)**  
-  Technical architecture guide, root-cause analysis of boot-time race conditions between `ufw` and `nftables`, zero-downtime remediation drop-ins, and audit scripts for Debian 13 / Proxmox LXC.
+  Penjelasan mudah dipahami tentang perbandingan dua sistem firewall di Linux (`ufw` dan `nftables`), kenapa keduanya bisa bentrok saat server baru dinyalakan, serta cara memperbaikinya tanpa mematikan layanan.
 
 ---
 
-### 🚧 Currently Working On
-- Expanding cluster-wide LXC health monitoring & watchdog automation (`lxc-health-guard` v2)
-- Standardizing sanitized infrastructure templates and zero-downtime operational runbooks
+### 🚧 Yang Sedang Saya Kerjakan
+- Mengembangkan alat pantau otomatis (`lxc-health-guard` v2) untuk memeriksa kesehatan layanan di dalam *cluster* server secara rutin.
+- Terus merapikan catatan teknis menjadi panduan yang lebih ramah bagi pemula.
 
 ---
 
-### 📫 Connect
+### 📫 Terhubung dengan Saya
 - GitHub: [@Nu-NetEnginee](https://github.com/Nu-NetEnginee)
